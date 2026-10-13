@@ -109,7 +109,7 @@ The prompt was tuned during the first four runs only with general rules, then fr
 Needs Docker and an OpenAI API key.
 
 ```bash
-git clone https://github.com/Khalid-Mehmood-117/ai-support-agent-with-tools.git
+git clone https://github.com/huzaifa-aamish-AI/ai-support-agent-with-tools.git
 cd ai-support-agent-with-tools
 cp .env.example .env    # then set OPENAI_API_KEY in .env
 docker compose up --build
@@ -132,4 +132,4 @@ To run the tests or the evaluation outside Docker, create a virtual environment,
 
 ## Author
 
-Khalid Mehmood, AI Engineer. https://www.upwork.com/freelancers/~015dd01a08f90c57c3
+Huzaifa Aamish, AI Engineer. https://www.upwork.com/freelancers/~015dd01a08f90c57c3
