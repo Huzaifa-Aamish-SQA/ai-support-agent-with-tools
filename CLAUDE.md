@@ -8,9 +8,9 @@ Public portfolio project on GitHub, shown to Upwork clients. Code quality, READM
 results matter.
 
 ## Owner
-Khalid Mehmood, AI Engineer. Working with Claude Code as the daily coding partner. Windows machine,
+Huzaifa Aamish, AI Engineer. Working with Claude Code as the daily coding partner. Windows machine,
 repo at C:\Data\Projects\ai-support-agent-with-tools. Commits are authored as
-Khalid Mehmood <khalidmehmood117@gmail.com> (repo-local git config).
+Huzaifa Aamish <huzaifa.aamish@gmail.com> (repo-local git config).
 
 ## Stack (fixed, do not change without asking)
 - Backend: Python 3.13, FastAPI
